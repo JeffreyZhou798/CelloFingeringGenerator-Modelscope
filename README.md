@@ -39,7 +39,7 @@ An automatic cello fingering generation tool developed based on academic researc
 ### Live Demo
 
 Try it out directly on ModelScope:
-👉 [Live Demo](https://www.modelscope.cn/studios/JeffreyZhou02/CelloFingeringGenerator-05)
+👉 [Live Demo](https://www.modelscope.cn/studios/JeffreyZhou02/CelloFingeringGenerator-05) https://www.modelscope.cn/studios/JeffreyZhou02/CelloFingeringGenerator-05
 
 ### Local Usage
 
@@ -350,7 +350,7 @@ MIT License - feel free to use for educational and research purposes!
 ### 在线演示
 
 直接在 ModelScope 上试用：
-👉 [在线演示](https://www.modelscope.cn/studios/JeffreyZhou02/CelloFingeringGenerator-05)
+👉 [在线演示](https://www.modelscope.cn/studios/JeffreyZhou02/CelloFingeringGenerator-05) https://www.modelscope.cn/studios/JeffreyZhou02/CelloFingeringGenerator-05
 
 ### 本地使用
 
